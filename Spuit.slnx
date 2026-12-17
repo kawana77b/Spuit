@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="src/Spuit.Core/Spuit.Core.csproj" />
+  <Project Path="src/Spuit.WPF/Spuit.WPF.csproj" />
+</Solution>

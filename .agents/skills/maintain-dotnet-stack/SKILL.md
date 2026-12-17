@@ -11,7 +11,7 @@ Keep the solution supported and its release pipeline working without changing ap
 
 Confirm these paths and settings against the current checkout before editing:
 
-- `Spuit.sln`: the solution.
+- `Spuit.slnx`: the solution (XML solution format).
 - `src/Spuit.Core/Spuit.Core.csproj`: Windows library using WPF and Windows Forms; declares x86 and x64 runtime identifiers.
 - `src/Spuit.WPF/Spuit.WPF.csproj`: WPF executable; publishes for Windows x64 as a self-contained, single-file application. Native DLLs can remain beside the executable and must be packaged too.
 - `global.json`: SDK selection policy, when present.
