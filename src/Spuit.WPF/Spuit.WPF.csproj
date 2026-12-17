@@ -50,7 +50,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <PackageReference Include="Microsoft.NET.ILLink.Tasks" Version="10.0.14" />
+    <PackageReference Include="Microsoft.NET.ILLink.Tasks" Version="10.0.16" />
     <EmbeddedResource Update="Localization\Lang.ja-JP.resx">
       <Generator></Generator>
     </EmbeddedResource>
