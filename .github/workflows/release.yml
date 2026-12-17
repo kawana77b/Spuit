@@ -18,7 +18,7 @@ jobs:
 
     env:
       Configuration: Release
-      SolutionName: Spuit.sln
+      SolutionName: Spuit.slnx
       WpfProject: src/Spuit.WPF/Spuit.WPF.csproj
 
     steps:
